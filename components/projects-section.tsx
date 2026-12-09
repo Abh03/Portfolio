@@ -19,6 +19,13 @@ const ProjectCard = ({ project }: { project: Project }) => {
               <h3 className="text-xl sm:text-2xl font-semibold mb-3 text-[#EDF4F5] transition-colors duration-300 group-hover:text-[#84DFD4]">{project.title}</h3>
               <p className="text-sm sm:text-base mb-4" style={{ color: "#E8B978" }}>{project.tech}</p>
               <p className="text-sm sm:text-base line-clamp-3" style={{ color: "#ACBAC8" }}>{project.description}</p>
+              {project.highlights && (
+                <ul className="mt-4 flex flex-wrap gap-2" aria-label={`${project.title} capabilities`}>
+                  {project.highlights.map((highlight) => (
+                    <li key={highlight} className="rounded-md border border-[#84DFD4]/25 bg-[#84DFD4]/10 px-2.5 py-1 text-xs font-medium text-[#D5F3EF]">{highlight}</li>
+                  ))}
+                </ul>
+              )}
               <span className="inline-block mt-3 text-sm font-medium text-[#84DFD4]">View details →</span>
             </div>
           </div>

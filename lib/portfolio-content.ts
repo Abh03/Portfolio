@@ -275,6 +275,7 @@ export type Project = {
   results: string[];
   link?: string;
   liveUrl?: string;
+  highlights?: string[];
 };
 
 export const projects: Project[] = [
@@ -324,6 +325,36 @@ export const projects: Project[] = [
     results: [
       "Shipped document extraction to Pontus, a live production shipping chatbot.",
       "Contributed production LLM workflows at NAVIO, including a shipment email-parsing migration from OpenAI to Gemini that cut LLM costs by about 90% using model routing, input sanitization, Redis caching, and atomic database locking.",
+    ],
+  },
+  {
+    title: "JARVIS — Autonomous Personal Assistant",
+    tech: "Python, asyncio, Codex App Server, MCP, Playwright, SQLite, Whisper, Vosk, Windows APIs",
+    description:
+      "A personal assistant I built to turn spoken or typed requests into completed work. JARVIS controls the computer, researches the web, uses connected tools, and runs background agent workflows with independent review, persistent memory, and task resumption.",
+    image: "/jarvis-assistant.svg",
+    link: "https://github.com/Abh03/JARVIS",
+    highlights: ["Computer control", "Web & browser tools", "Autonomous workflows", "Voice & Telegram"],
+    architecture: [
+      "Voice, text, or Telegram request",
+      "Local routing + relevant memory",
+      "Agent coordinator + background worker",
+      "Computer, browser, and connected tools",
+      "Evidence review + correction loop",
+      "Result delivery + resumable task state",
+    ],
+    implemented: [
+      "Built a hybrid runtime that executes everyday Windows commands locally with zero LLM calls and routes open-ended requests to a Codex agent with live web search, shell access, and MCP tools.",
+      "Integrated Windows application, window, keyboard, audio, and system controls, plus Playwright browser automation in a dedicated persistent Brave profile.",
+      "Designed a coordinator–worker pipeline for background tasks, with a separate context mediator and an independent reviewer that checks files, images, hashes, and recorded tool results. Review feedback returns to the worker for correction; unresolved questions go to the owner.",
+      "Built wake-word activation with Vosk, local Whisper transcription, streaming spoken replies, interruption handling, and an animated voice overlay; added an authenticated Telegram channel for remote requests and job updates.",
+      "Persisted owner preferences, project context, task checkpoints, and job state in SQLite so work can resume in the same agent session. Added an activity dashboard for request history, tool actions, timing, and runtime health.",
+      "Implemented an optional multi-account Gmail integration for search, summaries, drafts, and mailbox management, with a full draft preview and owner confirmation before sending.",
+    ],
+    results: [
+      "Handles quick desktop controls while longer agent tasks run in the background, keeping the assistant available for follow-up requests.",
+      "Checks completion against inspectable artifacts and execution evidence, with bounded correction cycles and escalation when owner input is needed.",
+      "Preserves task context across interruptions and restarts; interrupted work requires explicit resumption rather than automatic replay of uncertain actions.",
     ],
   },
   {
@@ -521,6 +552,7 @@ export const projects: Project[] = [
 const aiMlProjectTitles = new Set([
   "AI CV Screening System",
   "Pontus",
+  "JARVIS — Autonomous Personal Assistant",
   "Brain Tissue Classification using Hyperspectral Imaging",
   "Pneumonia Detection AI",
   "Voice Gender Classification",

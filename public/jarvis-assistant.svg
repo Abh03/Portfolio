@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">JARVIS autonomous personal assistant</title>
+  <desc id="desc">A glowing assistant core surrounded by voice, computer, web, tools, memory, and agent workflow capabilities.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#173c4b"/><stop offset="1" stop-color="#080f1b"/></radialGradient>
+    <radialGradient id="core"><stop stop-color="#d5fff7"/><stop offset=".25" stop-color="#84dfd4"/><stop offset=".7" stop-color="#268897"/><stop offset="1" stop-color="#102c40"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#84dfd4" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <g fill="none" stroke="#84dfd4">
+    <circle cx="600" cy="300" r="164" opacity=".12"/>
+    <circle cx="600" cy="300" r="137" stroke-width="2" stroke-dasharray="90 18 8 18" opacity=".6"/>
+    <circle cx="600" cy="300" r="115" opacity=".4"/>
+    <path d="M463 300H333M737 300H867M501 203l-58-58H333M699 203l58-58h110M501 397l-58 58H333M699 397l58 58h110" stroke-width="2" opacity=".45"/>
+  </g>
+  <circle cx="600" cy="300" r="92" fill="url(#core)"/>
+  <circle cx="600" cy="300" r="66" fill="#102838" stroke="#b7fff0" stroke-width="2"/>
+  <path d="M561 300h12l8-23 13 48 13-56 12 44 9-13h11" fill="none" stroke="#b7fff0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#111d2b" stroke="#84dfd4" stroke-opacity=".4">
+    <rect x="92" y="116" width="241" height="58" rx="14"/><rect x="92" y="271" width="241" height="58" rx="14"/><rect x="92" y="426" width="241" height="58" rx="14"/>
+    <rect x="867" y="116" width="241" height="58" rx="14"/><rect x="867" y="271" width="241" height="58" rx="14"/><rect x="867" y="426" width="241" height="58" rx="14"/>
+  </g>
+  <g fill="#d5f3ef" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">
+    <text x="212" y="154">VOICE &amp; TEXT</text><text x="212" y="309">COMPUTER CONTROL</text><text x="212" y="464">PERSISTENT MEMORY</text>
+    <text x="988" y="154">WEB &amp; BROWSER</text><text x="988" y="309">CONNECTED TOOLS</text><text x="988" y="464">AGENT WORKFLOWS</text>
+  </g>
+  <text x="600" y="565" fill="#edf4f5" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="12" text-anchor="middle">JARVIS</text>
+  <text x="600" y="612" fill="#e8b978" font-family="Arial,sans-serif" font-size="24" letter-spacing="3" text-anchor="middle">AUTONOMOUS PERSONAL ASSISTANT</text>
+</svg>
