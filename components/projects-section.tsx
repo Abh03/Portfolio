@@ -59,6 +59,11 @@ const ProjectCard = ({ project }: { project: Project }) => {
             </div>
           </div>
 
+          {project.liveUrl && (
+            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex rounded-md border border-[#84DFD4] px-4 py-2 text-sm font-semibold text-[#84DFD4] hover:bg-[#84DFD4]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#84DFD4]">
+              Visit live project ↗
+            </a>
+          )}
           {project.link && (
             <a href={project.link} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex rounded-md border border-[#84DFD4] px-4 py-2 text-sm font-semibold text-[#84DFD4] hover:bg-[#84DFD4]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#84DFD4]">
               View source on GitHub ↗

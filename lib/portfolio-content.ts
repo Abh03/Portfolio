@@ -274,6 +274,7 @@ export type Project = {
   implemented: string[];
   results: string[];
   link?: string;
+  liveUrl?: string;
 };
 
 export const projects: Project[] = [
@@ -299,6 +300,30 @@ export const projects: Project[] = [
     results: [
       "Benchmarked using 1,000 synthetically generated CVs across four job categories.",
       "Cut estimated LLM input tokens by 61.8% across 12 offline cases through evidence-preserving prompt compaction.",
+    ],
+  },
+  {
+    title: "Pontus",
+    tech: "Gemini, OpenAI APIs, Redis, Computer Vision, Prompt Engineering",
+    description:
+      "A live maritime AI assistant developed at NAVIO. I contributed vision-based bill-of-lading extraction, role-adaptive prompts, and reliable LLM workflows for shipping professionals.",
+    image: "/navio.png",
+    liveUrl: "https://app.pontus.im/",
+    architecture: [
+      "Maritime documents and shipping questions",
+      "Role-adaptive prompts",
+      "Gemini vision extraction",
+      "Per-field bounding boxes",
+      "Answers and extracted document data",
+    ],
+    implemented: [
+      "Built Gemini vision-based bill-of-lading extraction with per-field bounding boxes on complex maritime documents.",
+      "Implemented role-adaptive prompts for freight forwarders, cargo owners, and charterers.",
+      "Built a fault-tolerant regeneration workflow with soft deletes and rollback to prevent data corruption.",
+    ],
+    results: [
+      "Shipped document extraction to Pontus, a live production shipping chatbot.",
+      "Contributed production LLM workflows at NAVIO, including a shipment email-parsing migration from OpenAI to Gemini that cut LLM costs by about 90% using model routing, input sanitization, Redis caching, and atomic database locking.",
     ],
   },
   {
@@ -495,6 +520,7 @@ export const projects: Project[] = [
 
 const aiMlProjectTitles = new Set([
   "AI CV Screening System",
+  "Pontus",
   "Brain Tissue Classification using Hyperspectral Imaging",
   "Pneumonia Detection AI",
   "Voice Gender Classification",
