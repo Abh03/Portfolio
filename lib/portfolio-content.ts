@@ -106,7 +106,7 @@ export const educationData = [
     degree:
       "Advanced Engineering Program in AI Agent Workflows & Agentic Systems",
     institution: "IIT Madras Pravartak",
-    period: "Apr 2026 – Nov 2026 (expected)",
+    period: "Apr 2026 – Dec 2026 (expected)",
     logo: "/iit.jpg",
     description:
       "Coursework: multi-agent collaboration topologies; RAG and context engineering (pgvector, hybrid retrieval); multi-agent orchestration and observability (LangChain, LangGraph, LangSmith).",
@@ -146,33 +146,33 @@ export const publication = {
 
 export const experiences = [
   {
-    title: "Co-founder & AI Lead",
+    title: "AI Engineer",
     company: "CreoTech",
-    period: "May 2026 – Present · Part-time",
+    period: "May 2026 – Present",
     logo: "",
     description:
-      "Led AI and engineering for the MVP of a B2B employee-wellbeing platform.",
+      "Architected the MVP of a B2B employee-wellbeing platform.",
     achievements: [
       "Built a webcam-based posture estimation tool using MediaPipe landmarks and a regression model, with eye-strain reminders and guided exercises.",
     ],
     skills: ["Python", "FastAPI", "Next.js", "OpenCV", "MediaPipe"],
   },
   {
-    title: "Software Engineer (Traineeship)",
+    title: "Software Engineer",
     company: "Infinite Computer Solutions",
-    period: "Aug 2026 – Oct 2026 · Full-time",
+    period: "Aug 2026 – Oct 2026",
     logo: "/infinite-computer-solutions-logo.jpg",
     description:
-      "Full-time software engineering traineeship focused on an AI CV screening platform.",
+      "Built an AI CV screening platform for matching candidates across multiple job descriptions.",
     achievements: [
       "Built a platform to match a pool of 1,000+ CVs against multiple job descriptions at once, surface candidates who fit several roles, and shortlist top candidates for each role. More details under Projects section.",
     ],
     skills: ["FastAPI", "Angular", "PostgreSQL", "Redis", "Celery"],
   },
   {
-    title: "Software Engineer",
+    title: "AI Software Engineer",
     company: "NAVIO",
-    period: "Oct 2025 – Feb 2026 · Full-time",
+    period: "Oct 2025 – Feb 2026",
     logo: "/navio.png",
     description:
       "Built production LLM workflows and vision-based document extraction for a shipping-industry AI platform.",
@@ -184,12 +184,12 @@ export const experiences = [
     skills: ["Gemini", "Redis", "Computer Vision", "Prompt Engineering", "Database Reliability"],
   },
   {
-    title: "Co-founder & ML Engineer",
+    title: "ML Engineer",
     company: "Dr. Fish",
-    period: "Feb 2024 – Nov 2025 · Part-time",
+    period: "Feb 2024 – Nov 2025",
     logo: "/dr-fish-logo.png",
     description:
-      "Co-founded an award-recognized aquaculture startup and led its fish-disease classification work.",
+      "Developed and deployed a fish-disease classifier for an award-recognized aquaculture startup.",
     achievements: [
       "Trained a TensorFlow ResNet50 fish-disease classifier to 95% accuracy, deployed it on Hugging Face, and reduced inference latency from 200 ms to 120 ms.",
       "Built the FastAPI backend that served the model to the user-facing app. Dr. Fish was an ICT Award 2024 finalist and a Top 7 DIAL accelerator participant (Swiss Agency for Development and Cooperation).",
@@ -281,23 +281,23 @@ export const projects: Project[] = [
     title: "AI CV Screening System",
     tech: "Python, FastAPI, Angular/TypeScript, PostgreSQL/pgvector, Redis, Celery, Docker, SentenceTransformers, Gemini, pytest",
     description:
-      "A four-stage CV screening platform that matches 1,000+ CVs against multiple job descriptions, surfaces cross-matches, and shortlists top candidates per job using evidence-backed assessments.",
+      "A four-stage CV screening platform that matches CVs against multiple job descriptions, surfaces cross-matches, and shortlists top candidates per job using evidence-backed assessments. Benchmarked using 1,000 synthetically generated CVs across four job categories.",
     image: "/ai-cv-screening.svg",
     link: "https://github.com/Abh03/AI-CV-Screening/",
     architecture: [
-      "Multiple JDs + 1,000+ PDF CVs",
+      "Multiple JDs + PDF CVs",
       "PDF OCR + eligibility rules",
       "Hybrid pgvector/full-text retrieval",
       "Fused and reranked evidence",
       "Cited LLM assessment + human review",
     ],
     implemented: [
-      "Built PDF OCR, eligibility rules, and hybrid pgvector/full-text retrieval, then fused and reranked evidence to shortlist up to 15 candidates per job.",
+      "Built PDF OCR, eligibility rules, and hybrid pgvector/full-text retrieval, then fused and reranked evidence for candidate shortlisting.",
       "Added citation-verified LLM assessments, versioned scoring, human-review routing, and recoverable Celery workflows with quota controls.",
       "Built GitHub Actions CI covering tests, migrations, and Docker image builds.",
     ],
     results: [
-      "Shortlists up to 15 candidates per job and surfaces cross-matches across roles.",
+      "Benchmarked using 1,000 synthetically generated CVs across four job categories.",
       "Cut estimated LLM input tokens by 61.8% across 12 offline cases through evidence-preserving prompt compaction.",
     ],
   },

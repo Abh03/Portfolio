@@ -211,7 +211,7 @@ export function ContactSection() {
           </div>
 
           <a
-            href="/Abhyudit-Adhikari_AI-ML_Engineer.pdf"
+            href="/Abhyudit-Adhikari_Resume.docx"
             download
             className="mb-12 inline-flex rounded-lg border border-[#84DFD4] px-6 py-3 font-medium text-[#84DFD4] transition-colors hover:bg-[#84DFD4]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#84DFD4]"
           >

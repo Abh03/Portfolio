@@ -10,7 +10,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "Abhyudit Adhikari | AI/ML Engineer",
+  title: "Abhyudit Adhikari | AI/ML Engineer | LLM Systems & Computer Vision",
   description:
     "AI/ML Engineer focused on production LLM systems and computer vision. Built cost-efficient shipping AI, evidence-backed CV screening, and IEEE-published assistive navigation research.",
 }

@@ -103,10 +103,12 @@ export function AboutSection() {
                 and spatial audio.
               </p>
               <p>
-                Most recently, I built an evidence-backed CV screening system during
-                my time at Infinite Computer Solutions. It matches more than
-                1,000 CVs against multiple roles and flags candidates who fit several
-                positions. I also lead AI work on a posture-estimation tool at CreoTech.
+                At Infinite Computer Solutions, I built an evidence-backed CV
+                screening system that matches CVs against multiple roles and flags
+                candidates who fit several positions. I benchmarked it using 1,000
+                synthetically generated CVs across four job categories. At CreoTech,
+                I architected the MVP of a B2B employee-wellbeing platform with
+                webcam-based posture estimation, eye-strain reminders, and guided exercises.
                 Across computer vision, RAG, and LLM integration,
                 I focus on the full path from model to reliable workflow: data,
                 evaluation, APIs, deployment, and human review. I am especially
